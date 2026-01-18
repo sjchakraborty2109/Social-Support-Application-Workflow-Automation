@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyc
+.venv/
+
+# Environment variables (keep .env.example, ignore .env)
+.env
+.env.local
+
+# IDE
+.vscode/
+.idea/
+
+# Project specific - Trained models
+models/*.pkl
+
+# Project specific - Logs
+logs/*.log
+
+# Project specific - Uploads
+data/uploads/*
+
+# Keep directory structure
+!models/.gitkeep
+!logs/.gitkeep
+!data/uploads/.gitkeep
